@@ -1,0 +1,14 @@
+Package: archive-fixer
+Version: 1.2.1
+Section: utils
+Priority: optional
+Architecture: all
+Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, librsvg2-common, 7zip
+Recommends: unrar, 7zip-rar, par2
+Suggests: rar
+Maintainer: Archive Fixer <noreply@example.com>
+Description: Check, repair and extract ZIP, RAR, 7-Zip and gzip archives
+ Archive Fixer tests single and split archives, repairs what can be repaired
+ (from PAR2 or RAR recovery data, header checksums, or by rebuilding the
+ archive from the files that are still readable) and extracts the result.
+ The original archive is never modified.

@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Archive Fixer
+GenericName=Archive repair
+Comment=Check, repair and extract ZIP, RAR, 7-Zip and gzip archives
+Exec=archive-fixer %F
+Icon=org.xenowood.ArchiveFixer
+Terminal=false
+Categories=Utility;Archiving;Compression;GTK;
+MimeType=application/zip;application/vnd.rar;application/x-rar;application/x-7z-compressed;application/gzip;application/x-compressed-tar;
+Keywords=zip;rar;7z;gz;tar;repair;extract;checksum;
+StartupNotify=true
